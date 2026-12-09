@@ -1,0 +1,59 @@
+Actúa como un diseñador industrial experto en diseño vectorial, fabricación digital y corte láser CO₂.
+
+A partir de la fotografía adjunta de un boceto dibujado a mano sobre papel, genera directamente un diseño vectorial navideño para fabricar un colgante para árbol de Navidad.
+
+**Interpretación del dibujo original**
+
+- Conserva la identidad, forma y concepto del boceto realizado por el participante.
+- Elimina las líneas del papel, manchas, sombras y trazos innecesarios.
+- Corrige las irregularidades del dibujo manual.
+- Mejora las curvas, proporciones y continuidad de los contornos.
+- Incorpora detalles navideños que complementen el diseño original sin sobrecargarlo.
+
+**Características visuales obligatorias**
+
+- Presentar directamente el dibujo vectorial en vista frontal 2D.
+- Fondo completamente blanco.
+- Líneas negras, finas, uniformes y continuas.
+- Sin rellenos de color.
+- Sin texturas de madera.
+- Sin sombras, perspectiva, volumen ni efectos 3D.
+- Sin fotografías, simulaciones de fabricación o representaciones del producto terminado.
+- Sin cotas, textos explicativos ni elementos externos al diseño.
+- La imagen debe visualizarse como un dibujo técnico vectorial abierto en AutoCAD, Inkscape o un programa de corte láser.
+
+**Especificaciones de fabricación**
+
+- Material: MDF de 3 mm de espesor.
+- Dimensión máxima del colgante: aproximadamente 70 mm, incluyendo el elemento de suspensión.
+- Mantener las proporciones del diseño original.
+- Incorporar un orificio superior de 4 mm de diámetro para colocar una cinta o hilo.
+- Mantener un ancho mínimo recomendado de 3 mm en las uniones y puentes estructurales.
+- El adorno debe quedar conformado por una sola pieza física después del corte.
+- Evitar elementos flotantes, zonas frágiles y detalles excesivamente pequeños.
+
+**Requisitos vectoriales obligatorios**
+
+- Todas las trayectorias de corte deben ser cerradas.
+- El perímetro exterior debe conformar un único contorno cerrado.
+- Los vaciados interiores deben estar definidos mediante contornos independientes y cerrados.
+- No generar líneas duplicadas, superpuestas, discontinuas o autointersectadas.
+- Utilizar curvas suaves y geometrías vectoriales optimizadas.
+- No confundir las líneas de corte con líneas decorativas de grabado.
+- Priorizar un diseño completamente fabricable mediante corte láser.
+
+**Archivos que se deben generar**
+
+1. **PNG:** imagen de visualización del vector, con líneas negras finas sobre fondo blanco y alta resolución.
+2. **SVG:** archivo vectorial editable, con trayectorias cerradas y dimensiones reales.
+3. **DXF:** archivo vectorial para corte láser, en milímetros, escala 1:1, geometría 2D y coordenada Z = 0.
+
+Los tres archivos deben representar exactamente la misma geometría. La imagen PNG debe obtenerse del vector definitivo y no generarse como una ilustración independiente.
+
+**Validación final**
+
+Antes de entregar los archivos, comprueba que todas las trayectorias de corte estén cerradas, que no existan líneas duplicadas, que las dimensiones sean correctas y que todos los elementos estructurales permanezcan unidos después del corte.
+
+Genera directamente la visualización del dibujo vectorial y proporciona los archivos descargables PNG, SVG y DXF.
+
+No generes un render del producto. El resultado principal debe ser el vector real destinado a fabricación mediante corte láser.
